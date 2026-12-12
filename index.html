@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сергій Фень</title>
+<meta name="claude:search" content="Особистий сайт-візитка консультанта з операційної діяльності в роздрібній торгівлі, українською та англійською. Перелік послуг: оптимізація процесів, автоматизація, зменшення витрат, стандарти й аналітика, з посиланням на LinkedIn. Сталева панель з червоним акцентом і малюнком процесу, що стає прямим.">
+<meta name="description" content="Сергій Фень, консультант з операційної діяльності в роздрібній торгівлі: оптимізація процесів, автоматизація рутини, зменшення операційних витрат.">
+<meta property="og:title" content="Сергій Фень, консультант з операційної діяльності">
+<meta property="og:description" content="Допомагаю роздрібному бізнесу й мережам супермаркетів працювати ефективніше та витрачати менше.">
+<meta property="og:type" content="website">
+<!-- Тег підтвердження ChatGPT буде тут -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272c);--ink:light-dark(#0b0c0d,#eef1f3);--soft:light-dark(#3c4248,#b4bcc3);--line:light-dark(#b8c0c7,#353b41);--red:#e8251a;--card:light-dark(#ffffff,#1b1f23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+html[data-l=en] [lang=uk],html:not([data-l=en]) [lang=en]{display:none}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+nav b{font-family:"Inter Tight",sans-serif;font-size:18px}
+nav .links{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;padding:10px 10px;border-radius:6px;color:var(--soft)}
+nav .links a:hover{color:var(--ink)}
+.sw{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.sw button{font:600 14px Inter,sans-serif;min-width:44px;min-height:40px;border:0;background:transparent;color:var(--soft);cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.hero{background:var(--panel)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{font-weight:600;color:var(--red);margin:0 0 14px}
+.hero h1{font-size:clamp(36px,5.4vw,52px);margin-bottom:20px}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:34em;margin:0 0 12px}
+.hero p.sub{color:var(--soft);margin:0 0 28px;max-width:36em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600}
+.btn:hover{filter:brightness(1.08)}
+.art{width:100%;height:auto;display:block}
+.art .t{font:600 15px Inter,sans-serif;fill:var(--ink)}
+.art .s{font:500 13px Inter,sans-serif;fill:var(--soft)}
+section h2{font-size:clamp(30px,3.6vw,40px);margin-bottom:28px}
+.svc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0;border-top:3px solid var(--ink)}
+.svc li{padding:22px 20px 26px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:22px;margin-bottom:10px;display:flex;gap:12px;align-items:baseline}
+.svc h3 i{flex:none;width:10px;height:10px;background:var(--red);border-radius:2px;transform:translateY(-2px)}
+.svc p{margin:0;color:var(--soft);max-width:34em}
+.who{background:var(--ink);color:var(--bg)}
+.who .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+.who h2{margin:0;font-size:clamp(28px,3.4vw,40px)}
+.who p{margin:0;font-size:18px;max-width:30em}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.contact h2{margin:0 0 8px}
+.contact p{margin:0;color:var(--soft)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.hero .wrap,.who .wrap{grid-template-columns:minmax(0,1fr)}nav .links a.opt{display:none}}
+</style>
+</head>
+<body>
+<nav class="band" style="padding-block:10px">
+  <b><span lang="uk">Сергій Фень</span><span lang="en">Serhii Fen</span></b>
+  <div class="links">
+    <a class="opt" href="#services"><span lang="uk">Послуги</span><span lang="en">Services</span></a>
+    <a class="opt" href="#contact"><span lang="uk">Контакт</span><span lang="en">Contact</span></a>
+    <div class="sw" role="group" aria-label="Мова / Language">
+      <button id="l-uk" type="button" aria-pressed="true">UA</button>
+      <button id="l-en" type="button" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <p class="role"><span lang="uk">Консультант з операційної діяльності</span><span lang="en">Retail operations consultant</span></p>
+      <h1><span lang="uk">Ефективніші процеси, менші витрати</span><span lang="en">Leaner processes, lower costs</span></h1>
+      <p class="lead"><span lang="uk">Допомагаю роздрібному бізнесу й мережам супермаркетів працювати ефективніше та витрачати менше.</span><span lang="en">I help retailers and supermarket chains run more efficiently and spend less.</span></p>
+      <p class="sub"><span lang="uk">Маю практичний досвід керування операційною діяльністю мережі магазинів в Україні.</span><span lang="en">I have hands-on experience running operations for a store chain in Ukraine.</span></p>
+      <a class="btn" href="https://www.linkedin.com/in/serhii-fen-443828109" rel="noopener"><span lang="uk">Написати в LinkedIn</span><span lang="en">Message me on LinkedIn</span></a>
+    </div>
+    <svg class="art" viewBox="0 0 560 400" role="img" aria-label="Заплутаний процес стає прямим / A tangled process becomes a straight line">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity=".35"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4046"/><stop offset="1" stop-color="#101214"/></linearGradient>
+      </defs>
+      <rect x="18" y="40" width="524" height="300" rx="18" fill="var(--card)" stroke="var(--line)"/>
+      <ellipse cx="280" cy="360" rx="230" ry="14" fill="#000" opacity=".12"/>
+      <path d="M50 210 C 80 120, 120 300, 150 180 S 190 90, 175 230 S 120 260, 160 150 S 230 260, 212 200" fill="none" stroke="var(--soft)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+      <path d="M50 210 C 80 120, 120 300, 150 180 S 190 90, 175 230 S 120 260, 160 150 S 230 260, 212 200" fill="none" stroke="var(--soft)" stroke-width="2" opacity=".5"/>
+      <g transform="translate(280 200)">
+        <circle r="62" fill="url(#g2)"/>
+        <g fill="url(#g2)">
+          <rect x="-12" y="-80" width="24" height="26" rx="4"/><rect x="-12" y="54" width="24" height="26" rx="4"/>
+          <rect x="-80" y="-12" width="26" height="24" rx="4"/><rect x="54" y="-12" width="26" height="24" rx="4"/>
+          <rect x="-12" y="-80" width="24" height="26" rx="4" transform="rotate(45)"/><rect x="-12" y="54" width="24" height="26" rx="4" transform="rotate(45)"/>
+          <rect x="-80" y="-12" width="26" height="24" rx="4" transform="rotate(45)"/><rect x="54" y="-12" width="26" height="24" rx="4" transform="rotate(45)"/>
+        </g>
+        <circle r="62" fill="none" stroke="#5a636b" stroke-width="2"/>
+        <path d="M-40 -40 A56 56 0 0 1 30 -50" fill="none" stroke="#9aa4ad" stroke-width="3" stroke-linecap="round"/>
+        <circle r="22" fill="var(--panel)" stroke="#5a636b" stroke-width="2"/>
+        <circle r="7" fill="var(--red)"/>
+      </g>
+      <line x1="348" y1="200" x2="520" y2="200" stroke="var(--red)" stroke-width="5" stroke-linecap="round"/>
+      <g fill="var(--red)">
+        <circle cx="390" cy="200" r="9"/><circle cx="445" cy="200" r="9"/><circle cx="500" cy="200" r="9"/>
+      </g>
+      <path d="M508 188 L524 200 L508 212" fill="none" stroke="var(--red)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="s" x="56" y="300" lang="uk">ручна рутина</text><text class="s" x="56" y="300" lang="en">manual routine</text>
+      <text class="t" x="364" y="248" lang="uk">чіткий процес</text><text class="t" x="364" y="248" lang="en">clear process</text>
+      <text class="s" x="364" y="270" lang="uk">менше кроків і витрат</text><text class="s" x="364" y="270" lang="en">fewer steps, lower cost</text>
+    </svg>
+  </div>
+</header>
+
+<section id="services" class="band">
+  <div class="wrap">
+    <h2><span lang="uk">Чим можу допомогти</span><span lang="en">How I can help</span></h2>
+    <ul class="svc" id="svc"></ul>
+  </div>
+</section>
+
+<section class="who band">
+  <div class="wrap">
+    <h2><span lang="uk">Для кого</span><span lang="en">Who I work with</span></h2>
+    <p><span lang="uk">Працюю з малим і середнім роздрібним бізнесом.</span><span lang="en">I work with small and medium-sized retail businesses.</span></p>
+  </div>
+</section>
+
+<section id="contact" class="contact band">
+  <div class="wrap">
+    <div>
+      <h2><span lang="uk">Обговорімо ваш процес</span><span lang="en">Let's talk about your process</span></h2>
+      <p><span lang="uk">Напишіть мені в LinkedIn, і я відповім.</span><span lang="en">Send me a message on LinkedIn and I will get back to you.</span></p>
+    </div>
+    <a class="btn" href="https://www.linkedin.com/in/serhii-fen-443828109" rel="noopener">LinkedIn: serhii-fen</a>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:20px">
+  <div class="wrap">
+    <span>© 2026 <span lang="uk">Сергій Фень</span><span lang="en">Serhii Fen</span></span>
+    <span lang="uk">Консультант з операційної діяльності</span><span lang="en">Retail operations consultant</span>
+  </div>
+</footer>
+
+<script>
+{
+  const items=[
+    ["Оптимізація процесів","Знаходжу зайві кроки, дублювання й втрати часу в роботі магазину та офісу.","Process optimisation","I find extra steps, duplication and lost time in store and office work."],
+    ["Автоматизація рутини","Telegram-боти, Google Таблиці, автоматичні звіти замість ручної роботи.","Automating routine work","Telegram bots, Google Sheets and automatic reports instead of manual work."],
+    ["Зменшення операційних витрат","Аналіз статей витрат, графіків персоналу, закупівель і списань.","Lower operating costs","Review of cost lines, staff schedules, purchasing and write-offs."],
+    ["Стандарти й контроль","Регламенти, чек-листи, аудити магазинів.","Standards and control","Procedures, checklists and store audits."],
+    ["Аналітика","Показники продажів і витрат, які допомагають ухвалювати рішення.","Analytics","Sales and cost metrics that help you make decisions."]
+  ];
+  const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById('svc').innerHTML=items.map(([a,b,c,d])=>`<li><h3><i></i><span lang="uk">${esc(a)}</span><span lang="en">${esc(c)}</span></h3><p><span lang="uk">${esc(b)}</span><span lang="en">${esc(d)}</span></p></li>`).join('');
+  const root=document.documentElement,bu=document.getElementById('l-uk'),be=document.getElementById('l-en');
+  const set=l=>{root.dataset.l=l;root.lang=l==='en'?'en':'uk';bu.setAttribute('aria-pressed',l!=='en');be.setAttribute('aria-pressed',l==='en');document.title=l==='en'?'Serhii Fen':'Сергій Фень'};
+  bu.addEventListener('click',()=>{set('uk');try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}});
+  be.addEventListener('click',()=>{set('en');location.hash='en'});
+  const fromHash=()=>set(location.hash==='#en'?'en':'uk');
+  window.addEventListener('hashchange',fromHash);fromHash();
+}
+</script>
+</body>
+</html>
