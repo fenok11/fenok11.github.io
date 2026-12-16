@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Як автоматизувати звітність магазину через Google Таблиці і Telegram | Сергій Фень</title>
+<meta name="description" content="Покроково: як зібрати звіти магазинів у Google Таблиці, налаштувати форми для чек-листів, формули QUERY та IMPORTRANGE, дашборд і автоматичні повідомлення в Telegram.">
+<meta name="author" content="Сергій Фень">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fenok11.github.io/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Як автоматизувати звітність магазину через Google Таблиці і Telegram | Сергій Фень">
+<meta property="og:description" content="Покроково: як зібрати звіти магазинів у Google Таблиці, налаштувати форми для чек-листів, формули QUERY та IMPORTRANGE, дашборд і автоматичні повідомлення в Telegram.">
+<meta property="og:url" content="https://fenok11.github.io/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/">
+<meta property="og:site_name" content="Сергій Фень">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://fenok11.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c91d14'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Як автоматизувати звітність магазину через Google Таблиці і Telegram",
+   "description": "Покроково: як зібрати звіти магазинів у Google Таблиці, налаштувати форми для чек-листів, формули QUERY та IMPORTRANGE, дашборд і автоматичні повідомлення в Telegram.",
+   "inLanguage": "uk",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "author": {
+    "@type": "Person",
+    "@id": "https://fenok11.github.io/#person",
+    "name": "Сергій Фень",
+    "alternateName": [
+     "Фень Сергій",
+     "Serhii Fen"
+    ],
+    "url": "https://fenok11.github.io/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://fenok11.github.io/#person",
+    "name": "Сергій Фень",
+    "alternateName": [
+     "Фень Сергій",
+     "Serhii Fen"
+    ],
+    "url": "https://fenok11.github.io/"
+   },
+   "mainEntityOfPage": "https://fenok11.github.io/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/",
+   "image": "https://fenok11.github.io/og-image.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Сергій Фень",
+     "item": "https://fenok11.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статті",
+     "item": "https://fenok11.github.io/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Як автоматизувати звітність магазину через Google Таблиці",
+     "item": "https://fenok11.github.io/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="band">
+  <a href="/" style="text-decoration:none"><b><i></i>Сергій Фень</b></a>
+  <div class="links">
+    <a class="opt" href="/#services">Послуги</a>
+    <a href="/blog/">Статті</a>
+    <a href="/#contact">Контакт</a>
+  </div>
+</nav>
+<header class="head band"><div class="wrap">
+<p class="crumbs"><a href="/">Головна</a> / <a href="/blog/">Статті</a></p>
+<h1>Як автоматизувати звітність магазину через Google Таблиці</h1>
+<p>Директори магазинів щодня витрачають час на ручні звіти, а керівник - на те, щоб їх зібрати. Показую, як автоматизувати це на безкоштовних інструментах Google за кілька днів.</p>
+<p class="meta">Сергій Фень, консультант з операційної діяльності · 9 хв читання · 16 грудня 2026</p>
+</div></header>
+<article class="band">
+<p>Для автоматизації звітності не обов'язково купувати дорогу систему. Для мережі з кількох або кількох десятків магазинів часто вистачає Google Форм, Google Таблиць і Telegram-бота. Головне - продумати, які дані збирати і хто їх використовує.</p>
+
+<div class="box"><strong>Що отримаєте в результаті</strong>
+<ul>
+<li>Магазини заповнюють звіт з телефону за 2-3 хвилини.</li>
+<li>Усі дані одразу збираються в одну таблицю без пересилання файлів.</li>
+<li>Керівник бачить зведену картину по мережі в одному місці.</li>
+<li>Відхилення приходять повідомленням у Telegram, не треба шукати їх вручну.</li>
+</ul></div>
+
+<h2>Крок 1. Визначте, що саме збирати</h2>
+<p>Найчастіша помилка - автоматизувати все одразу. Почніть з одного-двох звітів, які забирають найбільше часу. Типові кандидати:</p>
+<ul>
+<li>щоденний звіт магазину: виторг, кількість чеків, проблеми за день;</li>
+<li>списання і уцінки;</li>
+<li>чек-лист відкриття і закриття магазину;</li>
+<li>операційний аудит;</li>
+<li>журнал температур холодильного обладнання.</li>
+</ul>
+<p>Для кожного звіту запишіть: хто заповнює, як часто, хто читає і яке рішення ухвалює на його основі. Якщо рішення немає - такий звіт не потрібен.</p>
+
+<h2>Крок 2. Google Форма замість файлу</h2>
+<p>Форма зручніша за таблицю, яку пересилають: її не можна "зламати", поля обов'язкові, а відповіді самі потрапляють у таблицю.</p>
+<ul>
+<li>Перше поле - вибір магазину зі списку, а не ручне введення. Так не буде "Маг. 3", "магазин3" і "М3" в одній таблиці.</li>
+<li>Для чисел використовуйте перевірку відповіді (тільки число, діапазон).</li>
+<li>Для чек-листів - питання "так/ні" і поле для фото.</li>
+<li>Увімкніть збирання email, щоб бачити, хто заповнив.</li>
+</ul>
+<p>У налаштуваннях форми прив'яжіть її до Google Таблиці. Кожна відповідь стане окремим рядком з часом заповнення.</p>
+
+<h2>Крок 3. Зведення через QUERY</h2>
+<p>Функція <code>QUERY</code> працює як простий запит до бази даних: фільтрує, групує і рахує. Приклад: сума виторгу і кількість звітів по кожному магазину за поточний місяць. Припустимо, у листі "Відповіді" в стовпці A - час, B - магазин, C - виторг:</p>
+<pre><code>=QUERY('Відповіді'!A:C;
+ "select B, sum(C), count(C)
+  where A &gt;= date '"&amp;TEXT(EOMONTH(TODAY();-1)+1;"yyyy-mm-dd")&amp;"'
+  group by B
+  label B 'Магазин', sum(C) 'Виторг', count(C) 'Звітів'"; 1)</code></pre>
+<p class="note">У таблицях з українськими налаштуваннями аргументи розділяються крапкою з комою, з англійськими - комою.</p>
+
+<h2>Крок 4. Дані з інших таблиць через IMPORTRANGE</h2>
+<p>Якщо в кожного магазину вже є власна таблиця, не переносьте дані вручну. Функція <code>IMPORTRANGE</code> підтягує діапазон з іншого файлу:</p>
+<pre><code>=IMPORTRANGE("посилання_на_таблицю_магазину"; "Звіт!A2:F")</code></pre>
+<p>Першого разу таблиця попросить дозволити доступ. Кілька таких діапазонів можна об'єднати в один список і далі працювати з ним через <code>QUERY</code>.</p>
+
+<h2>Крок 5. Дашборд</h2>
+<p>Для керівника зробіть окремий лист "Дашборд" тільки з тим, що потрібно для рішень: ключові показники по магазинах, порівняння з планом, умовне форматування (червоне - відхилення). Якщо потрібні графіки і фільтри, підключіть таблицю до Looker Studio - це безкоштовний інструмент Google для звітів.</p>
+
+<h2>Крок 6. Повідомлення в Telegram</h2>
+<p>Щоб не відкривати таблицю постійно, налаштуйте сповіщення. Знадобиться бот (створюється через @BotFather в Telegram) і Google Apps Script (у таблиці: Розширення - Apps Script).</p>
+<p>Приклад скрипта: щоранку надсилає в чат список магазинів, які не здали вчорашній звіт.</p>
+<pre><code>function checkReports() {
+  const props = PropertiesService.getScriptProperties();
+  const token = props.getProperty('TG_TOKEN');
+  const chatId = props.getProperty('TG_CHAT');
+  const shops = ['Магазин 1', 'Магазин 2', 'Магазин 3'];
+
+  const rows = SpreadsheetApp.getActive()
+    .getSheetByName('Відповіді').getDataRange().getValues().slice(1);
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  const day = Utilities.formatDate(y, 'Europe/Kyiv', 'yyyy-MM-dd');
+
+  const done = rows
+    .filter(r =&gt; Utilities.formatDate(new Date(r[0]), 'Europe/Kyiv', 'yyyy-MM-dd') === day)
+    .map(r =&gt; r[1]);
+  const missing = shops.filter(s =&gt; !done.includes(s));
+  if (!missing.length) return;
+
+  UrlFetchApp.fetch('https://api.telegram.org/bot' + token + '/sendMessage', {
+    method: 'post',
+    payload: { chat_id: chatId, text: 'Не здали звіт за ' + day + ':\n' + missing.join('\n') }
+  });
+}</code></pre>
+<ul>
+<li>Токен бота і ID чату зберігайте у властивостях скрипта (Налаштування проєкту - Властивості скрипта), а не в коді.</li>
+<li>У розділі "Тригери" додайте запуск <code>checkReports</code> щодня, наприклад о 9:00.</li>
+<li>Так само можна надсилати сповіщення, якщо списання за день більші за поріг або температура в журналі поза нормою.</li>
+</ul>
+
+<h2>На що зважати</h2>
+<ul>
+<li><strong>Доступи.</strong> Магазини мають доступ тільки до форми, а не до зведеної таблиці.</li>
+<li><strong>Обсяги.</strong> Google Таблиці добре працюють з десятками тисяч рядків. Для щоденних даних про продажі по кожному товару в великій мережі потрібна база даних або облікова система.</li>
+<li><strong>Обліковий запис.</strong> Створюйте форми і таблиці в корпоративному обліковому записі, а не в особистому працівника, щоб не втратити доступ при звільненні.</li>
+<li><strong>Навчання.</strong> 15 хвилин інструктажу для директорів магазинів економлять тижні виправлень.</li>
+</ul>
+
+<h2>З чого почати</h2>
+<ol>
+<li>Виберіть один звіт, який зараз збирають вручну.</li>
+<li>Зробіть для нього Google Форму і зведену таблицю.</li>
+<li>Тиждень протестуйте на двох-трьох магазинах.</li>
+<li>Додайте Telegram-сповіщення і розширте на всю мережу.</li>
+</ol>
+<div class="cta">
+<h2>Потрібна допомога з вашим магазином?</h2>
+<p>Я Сергій Фень, займаюся консалтингом з операційної діяльності в роздрібній торгівлі. Допоможу знайти втрати й налаштувати процеси у вашій мережі.</p>
+<a class="btn" href="https://t.me/fenok11" target="_blank" rel="noopener noreferrer">Telegram: @fenok11</a><a class="btn" href="mailto:fenok11@gmail.com">fenok11@gmail.com</a>
+</div></article>
+<section class="more band"><div class="wrap"><h2>Інші статті</h2><ul><li><a href="/blog/spysannia-ovochiv-i-fruktiv/">Як зменшити списання овочів і фруктів у супермаркеті</a></li><li><a href="/blog/cheklyst-operatsiinoho-audytu-mahazynu/">Чек-лист операційного аудиту магазину</a></li></ul></div></section>
+<footer class="band"><div class="wrap"><span>© 2026 Сергій Фень</span><span>Консалтинг з операційної діяльності в рітейлі, Україна</span></div></footer>
+</body>
+</html>

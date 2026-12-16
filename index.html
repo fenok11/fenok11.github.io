@@ -208,6 +208,7 @@ nav b i{width:12px;height:12px;background:var(--red);border-radius:3px}
     <a class="opt" href="#services"><span lang="uk">Послуги</span><span lang="en">Services</span></a>
     <a class="opt" href="#steps"><span lang="uk">Як працюємо</span><span lang="en">How we work</span></a>
     <a class="opt" href="#about"><span lang="uk">Про мене</span><span lang="en">About</span></a>
+    <a class="opt" href="#articles"><span lang="uk">Статті</span><span lang="en">Articles</span></a>
     <a class="opt" href="#reviews"><span lang="uk">Відгуки</span><span lang="en">Reviews</span></a>
     <a class="opt" href="#contact"><span lang="uk">Контакт</span><span lang="en">Contact</span></a>
     <div class="sw" role="group" aria-label="Мова / Language">
@@ -351,6 +352,24 @@ nav b i{width:12px;height:12px;background:var(--red);border-radius:3px}
     <h2 class="rv"><span lang="uk">Відгуки</span><span lang="en">Reviews</span></h2>
     <div class="rvw" id="rvw"></div>
     <p class="note" id="rvnote"><span lang="uk">Шаблон: тут будуть справжні відгуки клієнтів.</span><span lang="en">Template: real client reviews will appear here.</span></p>
+  </div>
+</section>
+
+<style>
+.arts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.arts a{display:flex;flex-direction:column;gap:12px;height:100%;background:var(--alt);border-radius:18px;padding:28px 26px;text-decoration:none;transition:transform 250ms var(--out)}
+.arts a:active{transform:scale(.98)}
+.arts h3{font-size:22px}
+.arts p{margin:0;color:var(--soft);font-size:16px;flex:1}
+.arts span{color:var(--red);font-weight:600}
+@media(hover:hover) and (pointer:fine){.arts a:hover{transform:translateY(-4px)}}
+.allarts{display:inline-block;margin-top:24px;font-weight:600}
+</style>
+<section id="articles" class="band">
+  <div class="wrap">
+    <h2 class="rv"><span lang="uk">Статті</span><span lang="en">Articles (in Ukrainian)</span></h2>
+    <ul class="arts"><li class="rv" style="--d:0ms"><a href="https://fenok11.github.io/blog/spysannia-ovochiv-i-fruktiv/"><h3>Як зменшити списання овочів і фруктів у супермаркеті</h3><p>Практичний план для супермаркету: звідки беруться списання овочів і фруктів, як правильно приймати, зберігати, викладати й замовляти ФО та як рахувати результат.</p><span>Читати, 7 хв →</span></a></li><li class="rv" style="--d:70ms"><a href="https://fenok11.github.io/blog/cheklyst-operatsiinoho-audytu-mahazynu/"><h3>Чек-лист операційного аудиту магазину</h3><p>Готовий чек-лист операційного аудиту супермаркету: торговий зал, ціни, терміни придатності, холодильне обладнання, приймання, каса, персонал, безпека. Як оцінювати й що робити з результатами.</p><span>Читати, 8 хв →</span></a></li><li class="rv" style="--d:120ms"><a href="https://fenok11.github.io/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/"><h3>Як автоматизувати звітність магазину через Google Таблиці</h3><p>Покроково: як зібрати звіти магазинів у Google Таблиці, налаштувати форми для чек-листів, формули QUERY та IMPORTRANGE, дашборд і автоматичні повідомлення в Telegram.</p><span>Читати, 9 хв →</span></a></li></ul>
+    <a class="allarts" href="https://fenok11.github.io/blog/"><span lang="uk">Усі статті</span><span lang="en">All articles</span></a>
   </div>
 </section>
 

@@ -7,4 +7,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://fenok11.github.io/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok11.github.io/"/>
   </url>
+  <url>
+    <loc>https://fenok11.github.io/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://fenok11.github.io/blog/spysannia-ovochiv-i-fruktiv/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://fenok11.github.io/blog/cheklyst-operatsiinoho-audytu-mahazynu/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://fenok11.github.io/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
 </urlset>
