@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to automate store reporting with Google Sheets and Telegram | Serhii Fen</title>
+<meta name="description" content="Step by step: how to collect store reports in Google Sheets, set up forms for checklists, QUERY and IMPORTRANGE formulas, a dashboard and automatic Telegram notifications.">
+<meta name="author" content="Serhii Fen">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/">
+<link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/">
+<link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/">
+<link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to automate store reporting with Google Sheets and Telegram | Serhii Fen">
+<meta property="og:description" content="Step by step: how to collect store reports in Google Sheets, set up forms for checklists, QUERY and IMPORTRANGE formulas, a dashboard and automatic Telegram notifications.">
+<meta property="og:url" content="https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/">
+<meta property="og:site_name" content="Serhii Fen">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:image" content="https://fenok.pp.ua/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#c91d14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "How to automate store reporting with Google Sheets and Telegram",
+   "description": "Step by step: how to collect store reports in Google Sheets, set up forms for checklists, QUERY and IMPORTRANGE formulas, a dashboard and automatic Telegram notifications.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "author": {
+    "@type": "Person",
+    "@id": "https://fenok.pp.ua/#person",
+    "name": "Serhii Fen",
+    "alternateName": [
+     "Сергій Фень",
+     "Фень Сергій"
+    ],
+    "url": "https://fenok.pp.ua/?lang=en"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://fenok.pp.ua/#person",
+    "name": "Serhii Fen",
+    "alternateName": [
+     "Сергій Фень",
+     "Фень Сергій"
+    ],
+    "url": "https://fenok.pp.ua/?lang=en"
+   },
+   "mainEntityOfPage": "https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/",
+   "image": "https://fenok.pp.ua/og-image.png",
+   "translationOfWork": {
+    "@type": "Article",
+    "url": "https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/",
+    "inLanguage": "uk"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Serhii Fen",
+     "item": "https://fenok.pp.ua/?lang=en"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://fenok.pp.ua/en/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to automate store reporting with Google Sheets",
+     "item": "https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav class="band">
+  <a href="/?lang=en" style="text-decoration:none"><b><i></i>Serhii Fen</b></a>
+  <div class="links">
+    <a class="opt" href="/?lang=en#services">Services</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/?lang=en#contact">Contact</a>
+    <a class="lng" href="/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}" aria-label="Українська версія">UA</a>
+  </div>
+</nav>
+<header class="head band"><div class="wrap">
+<p class="crumbs"><a href="/?lang=en">Home</a> / <a href="/en/blog/">Articles</a></p>
+<h1>How to automate store reporting with Google Sheets</h1>
+<p>Store managers spend time every day on manual reports, and their manager spends time collecting them. Here is how to automate this with free Google tools in a few days.</p>
+<p class="meta">Serhii Fen, retail operations consultant · 9 min read · December 16, 2026</p>
+</div></header>
+<article class="band">
+<p>You don't need to buy an expensive system to automate reporting. For a chain of a few stores or a few dozen, Google Forms, Google Sheets and a Telegram bot are often enough. The key is to think through what data to collect and who uses it.</p>
+
+<div class="box"><strong>What you get in the end</strong>
+<ul>
+<li>Stores fill in a report on a phone in 2-3 minutes.</li>
+<li>All data goes straight into one spreadsheet, with no files sent back and forth.</li>
+<li>The manager sees the whole chain in one place.</li>
+<li>Deviations arrive as a Telegram message, so nobody has to hunt for them by hand.</li>
+</ul></div>
+
+<h2>Step 1. Decide exactly what to collect</h2>
+<p>The most common mistake is trying to automate everything at once. Start with one or two reports that take the most time. Typical candidates:</p>
+<ul>
+<li>the daily store report: sales, number of receipts, issues of the day;</li>
+<li>write-offs and markdowns;</li>
+<li>the store opening and closing checklist;</li>
+<li>the operations audit;</li>
+<li>the temperature log for refrigeration equipment.</li>
+</ul>
+<p>For each report, write down who fills it in, how often, who reads it and what decision they make based on it. If there is no decision, the report isn't needed.</p>
+
+<h2>Step 2. A Google Form instead of a file</h2>
+<p>A form is more convenient than a spreadsheet that gets emailed around: it can't be "broken", fields are required, and the answers go into a spreadsheet by themselves.</p>
+<ul>
+<li>Make the first field a store picked from a list, not typed in. That way you won't get "Str. 3", "store3" and "S3" in the same table.</li>
+<li>For numbers, use response validation (numbers only, within a range).</li>
+<li>For checklists, use "yes/no" questions and a field for a photo.</li>
+<li>Turn on email collection so you can see who filled it in.</li>
+</ul>
+<p>In the form settings, link it to a Google Sheet. Each response becomes a separate row with a timestamp.</p>
+
+<h2>Step 3. A summary with QUERY</h2>
+<p>The <code>QUERY</code> function works like a simple database query: it filters, groups and counts. Example: total sales and number of reports for each store in the current month. Suppose the "Responses" sheet has the timestamp in column A, the store in B and sales in C:</p>
+<pre><code>=QUERY('Responses'!A:C,
+ "select B, sum(C), count(C)
+  where A &gt;= date '"&amp;TEXT(EOMONTH(TODAY(),-1)+1,"yyyy-mm-dd")&amp;"'
+  group by B
+  label B 'Store', sum(C) 'Sales', count(C) 'Reports'", 1)</code></pre>
+<p class="note">In spreadsheets with English locale settings, arguments are separated by commas; with Ukrainian and many European locales, by semicolons.</p>
+
+<h2>Step 4. Data from other spreadsheets with IMPORTRANGE</h2>
+<p>If each store already has its own spreadsheet, don't copy the data by hand. The <code>IMPORTRANGE</code> function pulls a range from another file:</p>
+<pre><code>=IMPORTRANGE("store_spreadsheet_link", "Report!A2:F")</code></pre>
+<p>The first time, the spreadsheet will ask you to allow access. Several such ranges can be combined into one list and then worked on with <code>QUERY</code>.</p>
+
+<h2>Step 5. A dashboard</h2>
+<p>Make a separate "Dashboard" sheet for the manager with only what is needed for decisions: key figures by store, comparison with the plan, conditional formatting (red means a deviation). If you need charts and filters, connect the spreadsheet to Looker Studio, Google's free reporting tool.</p>
+
+<h2>Step 6. Telegram notifications</h2>
+<p>So that nobody has to keep opening the spreadsheet, set up notifications. You will need a bot (created through @BotFather in Telegram) and Google Apps Script (in the spreadsheet: Extensions - Apps Script).</p>
+<p>A sample script: every morning it sends the chat a list of stores that didn't submit yesterday's report.</p>
+<pre><code>function checkReports() {
+  const props = PropertiesService.getScriptProperties();
+  const token = props.getProperty('TG_TOKEN');
+  const chatId = props.getProperty('TG_CHAT');
+  const shops = ['Store 1', 'Store 2', 'Store 3'];
+
+  const rows = SpreadsheetApp.getActive()
+    .getSheetByName('Responses').getDataRange().getValues().slice(1);
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  const day = Utilities.formatDate(y, 'Europe/Kyiv', 'yyyy-MM-dd');
+
+  const done = rows
+    .filter(r =&gt; Utilities.formatDate(new Date(r[0]), 'Europe/Kyiv', 'yyyy-MM-dd') === day)
+    .map(r =&gt; r[1]);
+  const missing = shops.filter(s =&gt; !done.includes(s));
+  if (!missing.length) return;
+
+  UrlFetchApp.fetch('https://api.telegram.org/bot' + token + '/sendMessage', {
+    method: 'post',
+    payload: { chat_id: chatId, text: 'No report for ' + day + ':\n' + missing.join('\n') }
+  });
+}</code></pre>
+<ul>
+<li>Keep the bot token and chat ID in the script properties (Project Settings - Script Properties), not in the code.</li>
+<li>Under "Triggers", add a daily run of <code>checkReports</code>, for example at 9:00.</li>
+<li>In the same way you can send alerts when the day's write-offs exceed a threshold or a temperature in the log is out of range.</li>
+</ul>
+
+<h2>Things to keep in mind</h2>
+<ul>
+<li><strong>Access.</strong> Stores get access only to the form, not to the summary spreadsheet.</li>
+<li><strong>Volume.</strong> Google Sheets handles tens of thousands of rows well. Daily item-level sales data for a large chain needs a database or an accounting system.</li>
+<li><strong>Account.</strong> Create forms and spreadsheets in a company account, not an employee's personal one, so you don't lose access when someone leaves.</li>
+<li><strong>Training.</strong> A 15-minute briefing for store managers saves weeks of corrections.</li>
+</ul>
+
+<h2>Where to start</h2>
+<ol>
+<li>Pick one report that is currently collected by hand.</li>
+<li>Build a Google Form and a summary spreadsheet for it.</li>
+<li>Test it for a week in two or three stores.</li>
+<li>Add Telegram notifications and roll it out to the whole chain.</li>
+</ol>
+<div class="cta">
+<h2>Need help with your store?</h2>
+<p>I'm Serhii Fen, and I work as a retail operations consultant. I can help you find losses and set up processes across your chain.</p>
+<a class="btn" href="https://t.me/fenok11" target="_blank" rel="noopener noreferrer">Telegram: @fenok11</a><a class="btn" href="mailto:fenok11@gmail.com">fenok11@gmail.com</a>
+</div></article>
+<section class="more band"><div class="wrap"><h2>More articles</h2><ul><li><a href="/en/blog/reduce-fruit-and-vegetable-waste/">How to reduce fruit and vegetable waste in a supermarket</a></li><li><a href="/en/blog/store-operations-audit-checklist/">Store operations audit checklist</a></li></ul></div></section>
+<footer class="band"><div class="wrap"><span>© 2026 Serhii Fen</span><span>Retail operations consulting, Ukraine</span></div></footer>
+</body>
+</html>

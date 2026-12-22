@@ -9,18 +9,58 @@
   </url>
   <url>
     <loc>https://fenok.pp.ua/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/"/>
+  </url>
+  <url>
+    <loc>https://fenok.pp.ua/en/blog/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/"/>
   </url>
   <url>
     <loc>https://fenok.pp.ua/blog/spysannia-ovochiv-i-fruktiv/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/spysannia-ovochiv-i-fruktiv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/reduce-fruit-and-vegetable-waste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/spysannia-ovochiv-i-fruktiv/"/>
+  </url>
+  <url>
+    <loc>https://fenok.pp.ua/en/blog/reduce-fruit-and-vegetable-waste/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/spysannia-ovochiv-i-fruktiv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/reduce-fruit-and-vegetable-waste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/spysannia-ovochiv-i-fruktiv/"/>
   </url>
   <url>
     <loc>https://fenok.pp.ua/blog/cheklyst-operatsiinoho-audytu-mahazynu/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/cheklyst-operatsiinoho-audytu-mahazynu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/store-operations-audit-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/cheklyst-operatsiinoho-audytu-mahazynu/"/>
+  </url>
+  <url>
+    <loc>https://fenok.pp.ua/en/blog/store-operations-audit-checklist/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/cheklyst-operatsiinoho-audytu-mahazynu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/store-operations-audit-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/cheklyst-operatsiinoho-audytu-mahazynu/"/>
   </url>
   <url>
     <loc>https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/"/>
+  </url>
+  <url>
+    <loc>https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenok.pp.ua/en/blog/automate-store-reporting-google-sheets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/blog/avtomatyzatsiia-zvitnosti-mahazynu-google-tablytsi/"/>
   </url>
 </urlset>
