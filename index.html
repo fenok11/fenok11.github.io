@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="uk" href="https://fenok.pp.ua/">
 <link rel="alternate" hreflang="en" href="https://fenok.pp.ua/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://fenok.pp.ua/">
-<meta name="claude:search" content="Особистий сайт-візитка консультанта з операційної діяльності в роздрібній торгівлі, українською та англійською. Послуги, етапи співпраці, питання й відповіді, відгуки та форма зв'язку з каналами LinkedIn, email і Telegram. Стриманий дизайн у стилі Apple: великі заголовки по центру, світлі секції, синьо-фіолетовий градієнт, картки із заокругленими кутами, напівпрозора панель навігації, фото вгорі й у блоці Про мене, блок плиток із лічильниками й перемикачем До і Після та анімація лінії, що стає прямою.">
+<meta name="claude:search" content="Особистий сайт-візитка консультанта з операційної діяльності в роздрібній торгівлі, українською та англійською. Послуги, етапи співпраці, питання й відповіді, відгуки та форма зв'язку з каналами LinkedIn, email і Telegram. Стриманий дизайн у стилі Apple: великі заголовки по центру, світлі секції, синьо-фіолетовий градієнт, картки із заокругленими кутами, напівпрозора панель навігації, фото вгорі й у блоці Про мене, блок плиток із лічильниками й порівнянням До і Після з повзунком та анімація лінії, що стає прямою.">
 <meta name="author" content="Сергій Фень">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -335,20 +335,34 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .lang{background:var(--grad);color:#fff;justify-content:center}
 .lang b{font-size:clamp(34px,4vw,44px);letter-spacing:-.03em}
 .lang span{opacity:.9}
-.seg{display:inline-flex;align-self:flex-start;padding:3px;border-radius:980px;background:color-mix(in srgb,var(--ink) 8%,transparent)}
-.seg button{font:600 14px inherit;font-family:inherit;min-height:34px;min-width:72px;border:0;border-radius:980px;background:transparent;color:var(--soft);cursor:pointer;transition:background-color 300ms var(--spring),color 200ms ease}
-.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.15)}
-.flow{list-style:none;margin:0;padding:0;display:grid;gap:10px;flex:1;align-content:start}
-.flow li{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;background:var(--card);font-weight:500;transition:opacity 450ms var(--out),transform 550ms var(--spring),max-height 550ms var(--spring),padding 550ms var(--spring),margin 550ms var(--spring);max-height:80px}
-.flow li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--soft)}
-.flow li.a::before{background:var(--grad)}
-.flow[data-s="0"] li.a,.flow[data-s="1"] li.m{opacity:0;transform:scale(.96);max-height:0;padding-block:0;margin-block:-5px;overflow:hidden}
-.flow[data-s="1"] li.a{font-size:19px;padding:20px 18px}
 .cap{margin:0;color:var(--soft);font-size:14px}
 @media(max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.tile.big,.tools{grid-column:auto}}
 .about .ph{width:180px;height:180px;border-radius:50%;object-fit:cover;justify-self:center;margin-bottom:28px;padding:4px;background:var(--grad);box-shadow:0 20px 40px -20px rgb(79 91 240/.6)}
 .hph{display:block;width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 22px;padding:3px;background:var(--grad);box-shadow:0 14px 30px -16px rgb(79 91 240/.6)}
+.role{background:none;color:inherit}
+.role .nm{display:block;font-size:clamp(30px,4.2vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1.1;color:var(--ink);margin-bottom:8px}
+.role .rl{display:block;font-size:clamp(17px,1.6vw,21px);font-weight:600;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tile.big{grid-column:1/-1;grid-row:auto}
+.bento{grid-auto-flow:dense}.tools{grid-column:1/-1}
+.sub2{margin:-6px 0 4px;color:var(--soft);font-size:15px}
+.cmp{position:relative;border-radius:22px;overflow:hidden;min-height:300px;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.pane{position:absolute;inset:0;display:flex}
+.pb{background:light-dark(#e9ebf2,#232a44);color:var(--ink)}
+.pa{background:var(--grad);color:#fff;clip-path:inset(0 0 0 var(--p));justify-content:flex-end}
+.col{width:50%;padding:28px clamp(18px,3vw,36px);display:flex;flex-direction:column;gap:14px}
+.col b{font-size:21px;letter-spacing:-.02em}
+.col ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.col li{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.35}
+.pb li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:no-repeat center/10px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 2l6 6M8 2L2 8' stroke='%236b7390' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E"),color-mix(in srgb,var(--ink) 10%,transparent)}
+.pa li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:no-repeat center/11px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1.8 5.2l2.2 2.2L8.2 2.8' fill='none' stroke='%234f5bf0' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"),#fff}
+.hd{position:absolute;top:0;bottom:0;left:var(--p);width:44px;margin-left:-22px;display:grid;place-items:center;outline:none}
+.hd::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 12px rgb(0 0 0/.18)}
+.hd i{position:relative;width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 4px 14px rgb(0 0 0/.22);transition:transform 160ms ease-out}
+.hd i::before{content:"‹ ›";position:absolute;inset:0;display:grid;place-items:center;color:#4f5bf0;font-weight:700;font-size:17px;letter-spacing:2px}
+.cmp.dr .hd i,.hd:active i{transform:scale(1.12)}
+.hd:focus-visible i{outline:3px solid var(--link);outline-offset:3px}
+@media(max-width:640px){.cmp{cursor:auto;min-height:0}.pane{position:relative;clip-path:none}.col{width:100%}.hd,.sub2{display:none}}
 </style>
 </head>
 <body>
@@ -374,7 +388,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <div class="wrap">
     <div>
       <img class="hph" src="serhii.jpg" width="400" height="400" alt="Сергій Фень / Serhii Fen" decoding="async">
-      <h1 class="role"><span lang="uk">Сергій Фень, консалтинг з операційної діяльності в рітейлі</span><span lang="en">Serhii Fen, retail operations consulting</span></h1>
+      <h1 class="role"><span class="nm"><span lang="uk">Сергій Фень</span><span lang="en">Serhii Fen</span></span><span class="rl"><span lang="uk">консалтинг з операційної діяльності в рітейлі</span><span lang="en">retail operations consulting</span></span></h1>
       <p class="big"><span lang="uk">Ефективніші процеси, менші витрати</span><span lang="en">Leaner processes, lower costs</span></p>
       <p class="lead"><span lang="uk">Допомагаю роздрібному бізнесу й мережам супермаркетів працювати ефективніше та витрачати менше.</span><span lang="en">I help retailers and supermarket chains run more efficiently and spend less.</span></p>
       <p class="sub"><span lang="uk">Маю практичний досвід керування операційною діяльністю мережі магазинів в Україні.</span><span lang="en">I have hands-on experience running operations for a store chain in Ukraine.</span></p>
@@ -402,20 +416,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <h2 class="rv"><span lang="uk">Коротко про роботу</span><span lang="en">At a glance</span></h2>
     <div class="bento">
       <article class="tile big rv">
-        <div class="seg" role="group" aria-label="До / Після">
-          <button type="button" id="bf-0" aria-pressed="true"><span lang="uk">До</span><span lang="en">Before</span></button>
-          <button type="button" id="bf-1" aria-pressed="false"><span lang="uk">Після</span><span lang="en">After</span></button>
+        <h3><span lang="uk">Як зміниться щоденна звітність у ваших магазинах</span><span lang="en">How daily reporting in your stores will change</span></h3>
+        <p class="sub2"><span lang="uk">Потягніть повзунок, щоб порівняти.</span><span lang="en">Drag the slider to compare.</span></p>
+        <div class="cmp" id="cmp" style="--p:50%">
+          <div class="pane pb"><div class="col">
+            <b><span lang="uk">Зараз</span><span lang="en">Now</span></b>
+            <ul><li><span lang="uk">Звіти щодня зводять вручну</span><span lang="en">Reports are put together by hand every day</span></li><li><span lang="uk">Цифри розкидані по Excel і чатах</span><span lang="en">Figures are scattered across Excel and chats</span></li><li><span lang="uk">Про проблеми дізнаєтесь запізно</span><span lang="en">You learn about problems too late</span></li><li><span lang="uk">Час команди йде на рутину</span><span lang="en">The team's time goes into routine</span></li></ul>
+          </div></div>
+          <div class="pane pa" aria-hidden="false"><div class="col">
+            <b><span lang="uk">Після налаштування</span><span lang="en">After the setup</span></b>
+            <ul><li><span lang="uk">Звіт формується автоматично</span><span lang="en">The report builds itself</span></li><li><span lang="uk">Усі цифри в одній таблиці</span><span lang="en">All figures in one table</span></li><li><span lang="uk">Відхилення видно одразу</span><span lang="en">Deviations show up right away</span></li><li><span lang="uk">Команда займається продажами й клієнтами</span><span lang="en">The team focuses on sales and customers</span></li></ul>
+          </div></div>
+          <div class="hd" id="hd" role="slider" tabindex="0" aria-label="До / Після" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><i></i></div>
         </div>
-        <h3><span lang="uk">Від ручної рутини до чіткого процесу</span><span lang="en">From manual routine to a clear process</span></h3>
-        <ol class="flow" id="flow" data-s="0">
-          <li class="m"><span lang="uk">Збір даних з магазинів</span><span lang="en">Collecting data from stores</span></li>
-          <li class="m"><span lang="uk">Зведення в Excel вручну</span><span lang="en">Manual Excel consolidation</span></li>
-          <li class="m"><span lang="uk">Пересилання й уточнення</span><span lang="en">Forwarding and clarifying</span></li>
-          <li class="m"><span lang="uk">Перевірка помилок</span><span lang="en">Checking for errors</span></li>
-          <li class="a"><span lang="uk">Дані збираються автоматично</span><span lang="en">Data is collected automatically</span></li>
-          <li class="a"><span lang="uk">Готовий звіт у Google Таблицях або Telegram</span><span lang="en">Ready report in Google Sheets or Telegram</span></li>
-        </ol>
-        <p class="cap"><span lang="uk">Приклад того, як може змінитися щоденна звітність.</span><span lang="en">An example of how daily reporting can change.</span></p>
+        <p class="cap"><span lang="uk">Приклад того, що змінює автоматизація звітності.</span><span lang="en">An example of what reporting automation changes.</span></p>
       </article>
       <article class="tile num rv" style="--d:60ms"><b class="cnt" data-n="5">0</b><span lang="uk">напрямів послуг</span><span lang="en">service areas</span></article>
       <article class="tile num rv" style="--d:110ms"><b class="cnt" data-n="5">0</b><span lang="uk">етапів співпраці</span><span lang="en">steps of work together</span></article>
@@ -624,14 +638,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </script>
 <script>
 {
-  const fl=document.getElementById('flow'),b0=document.getElementById('bf-0'),b1=document.getElementById('bf-1');
-  const setS=s=>{fl.dataset.s=s;b0.setAttribute('aria-pressed',s===0);b1.setAttribute('aria-pressed',s===1)};
-  b0.addEventListener('pointerdown',()=>setS(0));b1.addEventListener('pointerdown',()=>setS(1));
-  b0.addEventListener('click',()=>setS(0));b1.addEventListener('click',()=>setS(1));
+  const cmp=document.getElementById('cmp'),hd=document.getElementById('hd');
+  let pos=50,drag=false,anim=0;
+  const setP=v=>{pos=Math.max(4,Math.min(96,v));cmp.style.setProperty('--p',pos+'%');hd.setAttribute('aria-valuenow',Math.round(pos))};
+  const fromX=x=>{const r=cmp.getBoundingClientRect();return (x-r.left)/r.width*100};
+  const springTo=(t,v0=0)=>{cancelAnimationFrame(anim);let x=pos,v=v0,last=performance.now();const k=170,c=26;const f=n=>{const dt=Math.min(.032,(n-last)/1000);last=n;const a=-k*(x-t)-c*v;v+=a*dt;x+=v*dt;setP(x);if(Math.abs(x-t)>.05||Math.abs(v)>.05)anim=requestAnimationFrame(f);else setP(t)};anim=requestAnimationFrame(f)};
+  cmp.addEventListener('pointerdown',e=>{drag=true;cancelAnimationFrame(anim);cmp.setPointerCapture(e.pointerId);cmp.classList.add('dr');setP(fromX(e.clientX))});
+  cmp.addEventListener('pointermove',e=>{if(drag)setP(fromX(e.clientX))});
+  const end=()=>{drag=false;cmp.classList.remove('dr')};
+  cmp.addEventListener('pointerup',end);cmp.addEventListener('pointercancel',end);
+  hd.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){setP(pos-5);e.preventDefault()}if(e.key==='ArrowRight'){setP(pos+5);e.preventDefault()}});
   const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const count=el=>{const n=+el.dataset.n;if(rm){el.textContent=n;return}const t0=performance.now(),d=900;const f=t=>{const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
   const co=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){count(e.target);co.unobserve(e.target)}},{threshold:.6});
   document.querySelectorAll('.cnt').forEach(el=>co.observe(el));
+  if(!rm){const so=new IntersectionObserver(es=>{if(es[0].isIntersecting){so.disconnect();setP(88);setTimeout(()=>{if(!drag)springTo(12)},450);setTimeout(()=>{if(!drag)springTo(50)},1350)}},{threshold:.5});so.observe(cmp)}
   const pg=document.getElementById('prog');let tk=false;
   const upd=()=>{const h=document.documentElement.scrollHeight-innerHeight;pg.style.transform=`scaleX(${h>0?scrollY/h:0})`;tk=false};
   addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
